@@ -1,0 +1,10 @@
+# Cài PyTorch bản GPU trước:
+#   uv pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
+transformers==5.27.1
+datasets==5.2.0
+accelerate==1.16.0
+scikit-learn==1.10.0
+pandas==3.1.2
+sentencepiece==0.2.3
+protobuf==7.37.1
+gradio==6.34.0
